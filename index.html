@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>animismus.eu – Respekt k přírodě a živému světu</title>
+  <meta name="description" content="Klidný prostor věnovaný animismu – přirozenému postoji úcty k přírodě, místům, organismům i tiché přítomnosti všeho kolem nás.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#uvod" class="brand" aria-label="animismus.eu – úvod">
+        <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+          <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+        </svg>
+        <span>animismus.eu</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Hlavní navigace">
+        <a href="#uvod" data-nav="uvod">Úvod</a>
+        <a href="#o-animismu" data-nav="o-animismu">Co je animismus</a>
+        <a href="#praxe" data-nav="praxe">Praxe a modlitby</a>
+        <a href="#clanky" data-nav="clanky">Články</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- SEKCE 1: ÚVOD -->
+    <section id="view-uvod" class="page-section">
+      <div class="hero">
+        <h1>Svět není jen soubor věcí.<br>Je to živé společenství.</h1>
+        <p class="lead">
+          Vítej na místě věnovaném animismu – přirozenému postoji úcty k přírodě, místům, organismům i tiché přítomnosti všeho, co nás obklopuje.
+        </p>
+        <div class="hero-actions">
+          <a href="#o-animismu" class="btn btn-primary">Co je animismus</a>
+          <a href="#praxe" class="btn btn-secondary">Praxe a modlitby</a>
+        </div>
+      </div>
+
+      <div class="pillars-grid">
+        <div class="card">
+          <h3>Vztah místo vlastnictví</h3>
+          <p>Příroda tu není jen proto, abychom ji využívali. Jsme její součástí – sousedy stromů, řek, kamenů i zvířat.</p>
+        </div>
+        <div class="card">
+          <h3>Prostor pro každého</h3>
+          <p>Ať už cítíš, že každá bytost a místo má svou vlastní duši, nebo přírodu vnímáš čistě věcně a s respektem bez nadpřirozena, tady jsi doma.</p>
+        </div>
+        <div class="card">
+          <h3>Klid v běžném dni</h3>
+          <p>Animismus nepotřebuje složité obřady. Začíná obyčejným ztišením, vděčností a pozorností k místu, kde právě stojíš.</p>
+        </div>
+      </div>
+
+      <div class="daily-prayer-box">
+        <div class="daily-prayer-header">
+          <span class="eyebrow">Slovo pro ztišení</span>
+          <button type="button" id="next-prayer-btn" class="text-btn">Jiné ztišení ↻</button>
+        </div>
+        <div id="home-prayer-content"></div>
+      </div>
+
+      <div class="section-block">
+        <div class="section-header">
+          <h2>Nejnovější články</h2>
+          <a href="#clanky" class="link-more">Všechny články →</a>
+        </div>
+        <div id="home-articles-list" class="articles-grid"></div>
+      </div>
+    </section>
+
+    <!-- SEKCE 2: CO JE ANIMISMUS -->
+    <section id="view-o-animismu" class="page-section" hidden>
+      <article class="prose">
+        <span class="eyebrow">Základy</span>
+        <h1>Co je to animismus?</h1>
+        <p class="lead">
+          Slovo <em>animismus</em> vychází z latinského <em>anima</em>, což znamená duše, dech nebo život. Ve své podstatě nejde o žádné přísné náboženství s pevnými dogmaty nebo knihou pravidel. Je to přirozený způsob, jakým se člověk dívá na svět kolem sebe – s vědomím, že v něm nejsme sami.
+        </p>
+
+        <p>Animismus můžeš vnímat dvěma různými, a přesto blízkými způsoby. Oba mají na tomto webu své místo:</p>
+
+        <div class="info-box">
+          <h2>1. Duchovní pohled: Duše ve všem</h2>
+          <p>
+            V tradičním pojetí má svou vlastní duši, vědomí nebo osobitou přítomnost téměř všechno. Nejen lidé a zvířata, ale také rostliny, houby, prastaré stromy, řeky, hory a kameny. Duši však mohou mít i věci vytvořené člověkem nebo nehmotné jevy – starý dům, který pamatuje generace, tiché náměstí, dávná památka, řemeslný nástroj, ale i samotné emoce či myšlenky. Všechno má svůj příběh a zaslouží si slušné zacházení.
+          </p>
+        </div>
+
+        <div class="info-box">
+          <h2>2. Sekulární (ateistický) pohled: Hluboký respekt bez nadpřirozena</h2>
+          <p>
+            Animistický postoj nevyžaduje víru v duchy nebo nadpřirozené bytosti. Může to být čistě etický a přirozený vztah ke světu. Vědomí, že les, řeka, mikroorganismy v půdě i lidské památky tvoří křehkou a úžasnou síť života. Když se k řece nebo starému stromu chováš s úctou, jako by měly vlastní důstojnost, mění to tvé jednání. Méně ničíš, víc nasloucháš a žiješ v větším míru se svým okolím.
+          </p>
+        </div>
+
+        <h2>O co nám tu jde?</h2>
+        <p>
+          Neřešíme tu ezoteriku, tajemné síly ani zaručené návody na štěstí. Jde nám o návrat k obyčejné lidské pokoře, míru a přirozenému respektu k přírodě i k místům, kde žijeme.
+        </p>
+      </article>
+    </section>
+
+    <!-- SEKCE 3: PRAXE A MODLITBY -->
+    <section id="view-praxe" class="page-section" hidden>
+      <div class="prose">
+        <span class="eyebrow">Každodenní přístup</span>
+        <h1>Jak žít animismus v běžném dni</h1>
+        <p class="lead">
+          Praxe animismu je prostá. Nejde o to něco si vynucovat, ale spíš si všímat a děkovat. Zkus třeba při vstupu do lesa v duchu pozdravit, poděkovat prameni za čistou vodu nebo se s úctou dotknout zdi staré stavby.
+        </p>
+        <p>Pokud hledáš slova, můžeš se inspirovat těmito krátkými modlitbami a ztišeními – klidně si je uprav tak, aby zněla přirozeně právě tobě.</p>
+      </div>
+
+      <div id="prayers-list" class="prayers-stack"></div>
+    </section>
+
+    <!-- SEKCE 4: ČLÁNKY (SEZNAM) -->
+    <section id="view-clanky" class="page-section" hidden>
+      <div class="prose">
+        <span class="eyebrow">Čtení a zamyšlení</span>
+        <h1>Články</h1>
+        <p class="lead">Texty o vztahu k přírodě, míru, přirozenosti i tiché přítomnosti míst kolem nás.</p>
+      </div>
+      <div id="all-articles-list" class="articles-list"></div>
+    </section>
+
+    <!-- DETAIL JEDNOHO ČLÁNKU -->
+    <section id="view-clanek" class="page-section" hidden>
+      <a href="#clanky" class="back-link">← Zpět na všechny články</a>
+      <article id="single-article-content" class="prose"></article>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand"><strong>animismus.eu</strong> – Respektuj přírodu.</p>
+      <button type="button" id="open-cookie-settings-btn" class="footer-cookie-link">Nastavení cookies</button>
+    </div>
+  </footer>
+
+  <!-- COOKIE LIŠTA (EU / ČR OPT-IN) -->
+  <div id="cookie-banner" class="cookie-banner" role="dialog" aria-modal="true" aria-labelledby="cookie-title" hidden>
+    <div class="cookie-box">
+      <h2 id="cookie-title">Nastavení souborů cookies</h2>
+      <p class="cookie-desc">
+        Tento web používá nezbytné technické soubory cookies a úložiště pro své základní fungování. S vaším souhlasem můžeme používat také nepovinné kategorie. Svůj souhlas můžete kdykoli změnit nebo odvolat.
+      </p>
+
+      <div id="cookie-details" class="cookie-details" hidden>
+        <label class="cookie-option">
+          <input type="checkbox" checked disabled>
+          <span>
+            <strong>Nezbytné</strong> – nutné pro základní provoz webu a uložení volby souhlasu.
+          </span>
+        </label>
+        <label class="cookie-option">
+          <input type="checkbox" id="cookie-opt-preferences">
+          <span>
+            <strong>Preference</strong> – zapamatování uživatelských voleb zobrazení.
+          </span>
+        </label>
+        <label class="cookie-option">
+          <input type="checkbox" id="cookie-opt-analytics">
+          <span>
+            <strong>Analytické</strong> – anonymní měření návštěvnosti pro zlepšení obsahu.
+          </span>
+        </label>
+      </div>
+
+      <div class="cookie-actions">
+        <button type="button" id="cookie-reject-btn" class="btn btn-secondary cookie-btn">Odmítnout nepovinné</button>
+        <button type="button" id="cookie-toggle-details-btn" class="btn btn-ghost cookie-btn">Podrobnosti</button>
+        <button type="button" id="cookie-save-btn" class="btn btn-secondary cookie-btn" hidden>Uložit volbu</button>
+        <button type="button" id="cookie-accept-all-btn" class="btn btn-primary cookie-btn">Přijmout vše</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Načtení obsahu (články a modlitby) -->
+  <script src="clanky.js"></script>
+
+  <!-- Logika správy souhlasu s cookies, přepínání stránek a vykreslování -->
+  <script>
+    (function () {
+      const CONSENT_KEY = 'animismus_cookie_consent_v1';
+      const CONSENT_COOKIE_NAME = 'animismus_consent';
+
+      function getSavedConsent() {
+        try {
+          const raw = window.localStorage.getItem(CONSENT_KEY);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (parsed && typeof parsed === 'object') {
+              return {
+                necessary: true,
+                preferences: Boolean(parsed.preferences),
+                analytics: Boolean(parsed.analytics),
+                updatedAt: parsed.updatedAt || null
+              };
+            }
+          }
+        } catch (e) {}
+
+        const match = document.cookie
+          .split('; ')
+          .find(row => row.startsWith(CONSENT_COOKIE_NAME + '='));
+        if (match) {
+          try {
+            const parsed = JSON.parse(decodeURIComponent(match.split('=')[1]));
+            return {
+              necessary: true,
+              preferences: Boolean(parsed.preferences),
+              analytics: Boolean(parsed.analytics),
+              updatedAt: parsed.updatedAt || null
+            };
+          } catch (e) {}
+        }
+        return null;
+      }
+
+      function saveConsent(preferences, analytics) {
+        const record = {
+          necessary: true,
+          preferences: Boolean(preferences),
+          analytics: Boolean(analytics),
+          updatedAt: new Date().toISOString()
+        };
+
+        try {
+          window.localStorage.setItem(CONSENT_KEY, JSON.stringify(record));
+        } catch (e) {}
+
+        const maxAge = 60 * 60 * 24 * 180;
+        const secureFlag = window.location.protocol === 'https:' ? '; Secure' : '';
+        document.cookie =
+          CONSENT_COOKIE_NAME + '=' + encodeURIComponent(JSON.stringify(record)) +
+          '; max-age=' + maxAge + '; path=/; SameSite=Lax' + secureFlag;
+
+        window.dispatchEvent(new CustomEvent('animismusConsentUpdated', { detail: record }));
+        return record;
+      }
+
+      window.maSouhlasS = function (kategorie) {
+        if (kategorie === 'necessary') return true;
+        const consent = getSavedConsent();
+        if (!consent) return false;
+        return Boolean(consent[kategorie]);
+      };
+
+      const cookieBanner = document.getElementById('cookie-banner');
+      const cookieDetails = document.getElementById('cookie-details');
+      const optPreferences = document.getElementById('cookie-opt-preferences');
+      const optAnalytics = document.getElementById('cookie-opt-analytics');
+      const rejectBtn = document.getElementById('cookie-reject-btn');
+      const toggleDetailsBtn = document.getElementById('cookie-toggle-details-btn');
+      const saveBtn = document.getElementById('cookie-save-btn');
+      const acceptAllBtn = document.getElementById('cookie-accept-all-btn');
+      const openSettingsBtn = document.getElementById('open-cookie-settings-btn');
+
+      function syncCookieForm() {
+        const current = getSavedConsent();
+        optPreferences.checked = current ? Boolean(current.preferences) : false;
+        optAnalytics.checked = current ? Boolean(current.analytics) : false;
+      }
+
+      function openCookieBanner(showDetails) {
+        syncCookieForm();
+        const detailsVisible = Boolean(showDetails);
+        cookieDetails.hidden = !detailsVisible;
+        saveBtn.hidden = !detailsVisible;
+        toggleDetailsBtn.textContent = detailsVisible ? 'Skrýt podrobnosti' : 'Podrobnosti';
+        cookieBanner.hidden = false;
+      }
+
+      function closeCookieBanner() {
+        cookieBanner.hidden = true;
+      }
+
+      rejectBtn.addEventListener('click', function () {
+        saveConsent(false, false);
+        closeCookieBanner();
+      });
+
+      acceptAllBtn.addEventListener('click', function () {
+        saveConsent(true, true);
+        closeCookieBanner();
+      });
+
+      toggleDetailsBtn.addEventListener('click', function () {
+        const willShow = cookieDetails.hidden;
+        cookieDetails.hidden = !willShow;
+        saveBtn.hidden = !willShow;
+        toggleDetailsBtn.textContent = willShow ? 'Skrýt podrobnosti' : 'Podrobnosti';
+      });
+
+      saveBtn.addEventListener('click', function () {
+        saveConsent(optPreferences.checked, optAnalytics.checked);
+        closeCookieBanner();
+      });
+
+      openSettingsBtn.addEventListener('click', function () {
+        openCookieBanner(true);
+      });
+
+      if (!getSavedConsent()) {
+        openCookieBanner(false);
+      }
+
+      // Přepínání stránek a vykreslování obsahu
+      const views = {
+        'uvod': document.getElementById('view-uvod'),
+        'o-animismu': document.getElementById('view-o-animismu'),
+        'praxe': document.getElementById('view-praxe'),
+        'clanky': document.getElementById('view-clanky'),
+        'clanek': document.getElementById('view-clanek')
+      };
+
+      const navLinks = document.querySelectorAll('.main-nav a');
+      let currentPrayerIndex = 0;
+
+      function renderHomePrayer() {
+        const container = document.getElementById('home-prayer-content');
+        if (!MODLITBY || MODLITBY.length === 0) return;
+        const p = MODLITBY[currentPrayerIndex];
+        container.innerHTML = `
+          <h3 class="prayer-title">${p.nazev}</h3>
+          <blockquote class="prayer-quote">„${p.text}“</blockquote>
+        `;
+      }
+
+      document.getElementById('next-prayer-btn').addEventListener('click', function () {
+        currentPrayerIndex = (currentPrayerIndex + 1) % MODLITBY.length;
+        renderHomePrayer();
+      });
+
+      function renderPrayersPage() {
+        const container = document.getElementById('prayers-list');
+        container.innerHTML = MODLITBY.map(p => `
+          <article class="prayer-card">
+            <div class="prayer-meta">${p.prilezitost}</div>
+            <h2>${p.nazev}</h2>
+            <blockquote class="prayer-quote">„${p.text}“</blockquote>
+          </article>
+        `).join('');
+      }
+
+      function createArticleCard(clanek) {
+        const imgHtml = clanek.obrazek
+          ? `<img src="${clanek.obrazek}" alt="${clanek.nazev}" class="article-thumb" loading="lazy">`
+          : '';
+        return `
+          <article class="card article-card">
+            ${imgHtml}
+            <div class="article-date">${clanek.datum}</div>
+            <h3><a href="#clanek/${clanek.id}">${clanek.nazev}</a></h3>
+            <p>${clanek.perex}</p>
+            <a href="#clanek/${clanek.id}" class="link-more">Číst článek →</a>
+          </article>
+        `;
+      }
+
+      function renderArticlesLists() {
+        const homeContainer = document.getElementById('home-articles-list');
+        const allContainer = document.getElementById('all-articles-list');
+        homeContainer.innerHTML = CLANKY.slice(0, 3).map(createArticleCard).join('');
+        allContainer.innerHTML = CLANKY.map(createArticleCard).join('');
+      }
+
+      function renderSingleArticle(id) {
+        const clanek = CLANKY.find(c => c.id === id);
+        const container = document.getElementById('single-article-content');
+
+        if (!clanek) {
+          container.innerHTML = `
+            <h1>Článek nebyl nalezen</h1>
+            <p>Omlouváme se, tento text na webu není nebo byl přesunut.</p>
+          `;
+          return;
+        }
+
+        const imgHtml = clanek.obrazek
+          ? `<img src="${clanek.obrazek}" alt="${clanek.nazev}" class="article-hero-img">`
+          : '';
+
+        container.innerHTML = `
+          <div class="article-date">${clanek.datum}</div>
+          <h1>${clanek.nazev}</h1>
+          ${imgHtml}
+          <div class="article-body">${clanek.obsah}</div>
+        `;
+      }
+
+      function router() {
+        const hash = window.location.hash.replace('#', '') || 'uvod';
+        let activeView = 'uvod';
+        let activeNav = 'uvod';
+
+        if (hash.startsWith('clanek/')) {
+          const id = hash.split('/')[1];
+          renderSingleArticle(id);
+          activeView = 'clanek';
+          activeNav = 'clanky';
+        } else if (views[hash]) {
+          activeView = hash;
+          activeNav = hash;
+        }
+
+        Object.keys(views).forEach(key => {
+          views[key].hidden = (key !== activeView);
+        });
+
+        navLinks.forEach(link => {
+          const isActive = link.dataset.nav === activeNav;
+          link.classList.toggle('active', isActive);
+          if (isActive) {
+            link.setAttribute('aria-current', 'page');
+          } else {
+            link.removeAttribute('aria-current');
+          }
+        });
+
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      renderHomePrayer();
+      renderPrayersPage();
+      renderArticlesLists();
+
+      window.addEventListener('hashchange', router);
+      router();
+    })();
+  </script>
+</body>
+</html>
+
