@@ -238,5 +238,24 @@ const CLANKY = [
       <h3>3. Udržuj ho živý a v míru</h3>
       <p>Koutek nemusí být neměnný. Může se proměňovat podle ročního období nebo podle toho, co tě zrovna těší. Ať už ho vnímáš duchovně jako místo tiché úcty k duši věcí, nebo čistě věcně jako koutek pro ztišení a vděčnost bez nadpřirozena, nejdůležitější je, aby v tobě budil klid a respekt.</p>
     `
+  },
+  {
+    id: "animisticka-etika",
+    nazev: "Animistická etika",
+    datum: "Zamyšlení",
+    obrazek: "",
+    perex: "Etika postavená na vztahu, pokoře a míru. Jak jednat s přírodou, místy, zvířaty i věcmi kolem sebe, když je bereme vážně.",
+    obsah: `
+      <p>Etika obvykle řeší, jak se chovat k druhým lidem, aby spolužití fungovalo spravedlivě a pokojně. Animistická etika tento kruh rozšiřuje: ptá se, jak jednat s přírodou, zvířaty, rostlinami, houbami, řekami, kameny, starými místy i věcmi, které tvoří náš svět.</p>
+
+      <h3>Vztah místo nadřazenosti</h3>
+      <p>Základem je opustit pocit, že člověk stojí nad vším ostatním jako pán a vlastník. Když vnímáš okolní svět jako společenství živých bytostí, míst a celků, přestáváš se na něj dívat jen jako na zdroj, který lze bez rozmyslu spotřebovat. Ptáš se: co to s tímto místem nebo tvorem udělá? Je to opravdu nutné?</p>
+
+      <h3>Míra, vděčnost a neškodění</h3>
+      <p>Animistická etika nestojí na tvrdých příkazech, ale na přirozené míře a vděčnosti. Znamená brát jen tolik, kolik má smysl, neničit z lehkovážnosti, vracet pozornost a péči tam, kde čerpáme, a zachovávat klid. Ať už vnímáš duchovní duši věcí, nebo volíš věcný, ateistický respekt bez nadpřirozena, úcta k živému světu i památkám má stejný plod – větší mír a ohleduplnost.</p>
+
+      <h3>Etika v běžném dni</h3>
+      <p>Nejde o velké ideály na papíře, ale o obyčejné chování: jak zacházíme s lesem, když jdeme na procházku, jak se staráme o starý dům nebo obyčejný předmět, jak mluvíme a jak nasloucháme. Tam, kde roste úcta a klid, se žije lépe všem.</p>
+    `
   }
 ];
