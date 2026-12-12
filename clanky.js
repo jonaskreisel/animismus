@@ -61,6 +61,21 @@ const MODLITBY = [
     nazev: "Duše sedmikrásky",
     prilezitost: "Při pohledu na drobný květ nebo hledání prosté radosti",
     text: "Děkuji ti, sedmikrásko, za tvoji skromnou krásu i houževnatost, se kterou rosteš i tam, kde to není snadné. Připomínej mi, že i malý, obyčejný kousek života má velkou hodnotu a dokáže potěšit."
+  },
+  {
+    nazev: "Duše sýkory",
+    prilezitost: "Při zaslechnutí ptačího hlasu nebo v chladnějších dnech",
+    text: "Zdravím tě, sýkoro, v tvé čilosti, hbitosti a radostném hlase i uprostřed ticha a chladu. Připomínej mi lehkost, zvídavost a schopnost najít světlo i tam, kde se zdá být málo tepla."
+  },
+  {
+    nazev: "Duše vzdělání",
+    prilezitost: "Při čtení, učení nebo hledání hlubšího porozumění",
+    text: "Děkuji za možnost poznávat, ptát se a rozšiřovat svůj obzor. Kéž mé učení vede k pokoře, moudrosti a ohleduplnosti k živému světu, nikoli k pýše nebo odtržení od reality."
+  },
+  {
+    nazev: "Duše šimpanze",
+    prilezitost: "Při zamyšlení nad blízkostí lidí, zvířat a společenstvím",
+    text: "Zdravím tě v tvé živosti, blízkosti a společenské vazbě. Připomínej mi naše společné kořeny v živé přírodě, citlivost ke vztahům i úctu ke každému tvoru, který sdílí tento svět."
   }
 ];
 
@@ -185,6 +200,43 @@ const CLANKY = [
       <h3>Mýtus 4: Musíš věřit v duchy, jinak to neplatí</h3>
       <p>Nemusíš. I bez víry v nadpřirozeno nebo duši může mít animistický postoj velkou váhu. Když vnímáš přírodu, organismy i památky s respektem, pokorou a snahou neškodit, žiješ v souladu s tím nejpodstatnějším, co animismus přináší.</p>
     `
+  },
+  {
+    id: "animismus-a-vanoce",
+    nazev: "Animismus a Vánoce",
+    datum: "Roční období a tradice",
+    obrazek: "",
+    perex: "Vánoční čas nemusí být jen o shonu a nákupech. Může to být chvíle tichého návratu k přírodě, vděčnosti a míru uprostřed zimy.",
+    obsah: `
+      <p>Vánoce v sobě nesou mnoho vrstev – křesťanskou tradici, starší zimní zvyky i dnešní moderní ruch. Z animistického pohledu na nich nejvíc vyniká to, co je hluboce lidské a přirozené: ztišení uprostřed krátkých zimních dnů, světlo v tmavém období a úcta k tomu, co nás drží nad vodou.</p>
+
+      <h3>Větvičky, světlo a ticho zimy</h3>
+      <p>V zimě příroda navenek odpočívá, ale pořád žije. Zelené větvičky jehličnanů, světlo svíček nebo vděčnost za teplo domova nám připomínají, že i v chladu a tmě zůstává přítomný život a naděje. Nemusíš přitom věřit v žádné nadpřirozeno – stačí vnímat klid, který takové chvíle přinášejí.</p>
+
+      <h3>Méně věcí, víc pozornosti</h3>
+      <p>Dnešní Vánoce často svádějí k hromadění věcí, které nikdo nepotřebuje. Animistický přístup nás vede k opaku: k úctě k tomu, co už máme, k promyšleným a šetrným darům i k poděkování za společný čas s blízkými a za jídlo na stole.</p>
+
+      <h3>Nezapomenout ani na svět venku</h3>
+      <p>Zimní dny jsou náročné pro ptáky, zvěř i stromy. Když při procházce poděkuješ lesu, nezapomeneš na drobné bytosti kolem sebe a zachováš klid i doma, stanou se Vánoce prostšími, mírumilovnějšími a opravdovějšími.</p>
+    `
+  },
+  {
+    id: "jak-si-doma-postavit-animisticky-oltar",
+    nazev: "Jak si doma postavit animistický oltář",
+    datum: "Cesta a praxe",
+    obrazek: "",
+    perex: "Jednoduchý koutek klidu nepotřebuje žádné esoterické pomůcky ani složité rituály. Stačí pár věcí, ke kterým máš upřímný vztah.",
+    obsah: `
+      <p>Když se řekne „oltář“, spousta lidí si vybaví kostelní lavice, kadidlo nebo ezoterické rituály. V animistickém pojetí ale nemusí jít o nic složitého ani tajemného. Může to být prostě malý, klidný koutek doma – připomínka úcty k přírodě, místům, organismům a míru.</p>
+
+      <h3>1. Vyber klidné místo</h3>
+      <p>Najdi kousek stolku, parapetu nebo poličky, kde nebude věcem překážet běžný provoz a kde se ti dobře zastaví na chvíli dech. Místo by mělo působit přehledně, čistě a přirozeně.</p>
+
+      <h3>2. Dej tam jen to, co má pro tebe význam</h3>
+      <p>Nejde o sbírku „magických“ předmětů. Klidně tam polož hladký kámen z procházky, spadlou větvičku, sušený květ, kousek dřeva nebo obyčejnou svíčku. Stejně dobře tam může být fotka oblíbeného místa, kniha nebo předmět, který ti připomíná vděčnost a klid.</p>
+
+      <h3>3. Udržuj ho živý a v míru</h3>
+      <p>Koutek nemusí být neměnný. Může se proměňovat podle ročního období nebo podle toho, co tě zrovna těší. Ať už ho vnímáš duchovně jako místo tiché úcty k duši věcí, nebo čistě věcně jako koutek pro ztišení a vděčnost bez nadpřirozena, nejdůležitější je, aby v tobě budil klid a respekt.</p>
+    `
   }
 ];
-
