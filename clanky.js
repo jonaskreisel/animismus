@@ -310,5 +310,43 @@ const CLANKY = [
       <h3>Tady a teď</h3>
       <p>Animistický smysl života se neodehrává až někde v daleké budoucnosti. Je přítomný pokaždé, když zpomalíš, podíváš se kolem sebe bez spěchu a projevíš úctu tomu, co právě žije a stojí před tebou.</p>
     `
+  },
+  {
+    id: "knezstvi-a-animismus",
+    nazev: "Kněžství a animismus",
+    datum: "Zamyšlení",
+    obrazek: "",
+    perex: "Animismus nestojí na prostřednících, posvěcených hodnostech ani církevní hierarchii. Přímý vztah k místu, přírodě i věcem může mít každý sám.",
+    obsah: `
+      <p>V mnoha tradičních náboženstvích hraje důležitou roli kněžství – zvláštní stav nebo úřad lidí, kteří mají blíž k posvátnu, zprostředkovávají obřady a vykládají závazná pravidla. V animismu nic takového nepotřebuješ. Nikdo nestojí mezi tebou a lesem, řekou, starým domem ani obyčejným dnem.</p>
+
+      <h3>Žádný prostředník není potřeba</h3>
+      <p>Když vstoupíš mezi stromy, zastavíš se u pramene nebo poděkuješ za domov, nepotřebuješ žádné svěcení, titul ani prostředníka. Vztah k okolí je přímý a osobní. Každý si ho buduje sám podle svého vnímání, klidu a upřímnosti.</p>
+
+      <h3>Místo hierarchie pokora a otevřenost</h3>
+      <p>Animismus nevyvyšuje nikoho nad druhé ani nad živý svět. Místo autority s pevnými příkazy jde o obyčejnou pokoru, vnímavost a úctu – ať už vnímáš duchovní duši ve všem, nebo volíš věcný, ateistický respekt bez nadpřirozena.</p>
+
+      <h3>Každý svým tempem</h3>
+      <p>To, že tu není žádné kněžství ani předpis, neznamená chaos nebo lhostejnost. Právě naopak: odpovědnost za to, jak se chováš k přírodě, památkám i lidem, leží přirozeně v tobě samém.</p>
+    `
+  },
+  {
+    id: "musime-mit-vsechno-co-vidime",
+    nazev: "Musíme mít všechno co vidíme?",
+    datum: "Zamyšlení",
+    obrazek: "",
+    perex: "Pěkná věc, hezké místo nebo drobný poklad z přírody nemusí skončit doma. Někdy je největší úctou nechat věci tam, kde jsou.",
+    obsah: `
+      <p>V běžném životě jsme často zvyklí, že když nás něco zaujme, líbí se nám nebo nás potěší, hned přemýšlíme, jak to získat, přivlastnit si to nebo odnést domů. Může jít o věc v obchodě, hezký kámen na cestě, větvičku v lese i květinu na louce.</p>
+
+      <h3>Radost z pohledu bez vlastnictví</h3>
+      <p>Nemusíme mít všechno, co vidíme. Starý strom v parku, tekoucí potok, zajímavá stavba nebo rozkvetlá louka tě mohou potěšit, zklidnit a obohatit i ve chvíli, kdy ti vůbec nepatří a neodnášíš si z nich ani kousek. Někdy je mnohem hezčí nechat věci tam, kde mají své přirozené místo.</p>
+
+      <h3>Míra a šetrnost v praxi</h3>
+      <p>Když se ptáš, jestli něco opravdu potřebuješ nebo jestli by to nemělo zůstat na svém místě, brzdíš zbytečný shon i hromadění. V animistickém pohledu to platí pro hmotné věci i pro přírodu: méně brát z lehkovážnosti znamená víc úcty k celku i větší klid pro tebe samotného.</p>
+
+      <h3>Když stačí jen vnímat a poděkovat</h3>
+      <p>Stačí se na chvíli zastavit, podívat se s pozorností a jít dál. Svět kolem nás zůstane bohatší, klidnější a přirozenější – a my s ním.</p>
+    `
   }
 ];
