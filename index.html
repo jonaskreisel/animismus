@@ -26,7 +26,6 @@
         <a href="#praxe" data-nav="praxe">Praxe a modlitby</a>
         <a href="#svatyne" data-nav="svatyne">Svatyně</a>
         <a href="#clanky" data-nav="clanky">Články</a>
-        <a href="#slovnik" data-nav="slovnik">Slovník pojmů</a>
       </nav>
     </div>
   </header>
@@ -124,7 +123,7 @@
       <div id="prayers-list" class="prayers-stack"></div>
     </section>
 
-        <!-- SEKCE: DIGITÁLNÍ SVATYNĚ -->
+    <!-- SEKCE: DIGITÁLNÍ SVATYNĚ -->
     <section id="view-svatyne" class="page-section" hidden>
       <div class="prose">
         <span class="eyebrow">Tichý prostor</span>
@@ -133,7 +132,7 @@
       <div id="svatyne-root"></div>
     </section>
 
-   <!-- SEKCE 4: ČLÁNKY (SEZNAM) -->
+    <!-- SEKCE 4: ČLÁNKY (SEZNAM) -->
     <section id="view-clanky" class="page-section" hidden>
       <div class="prose">
         <span class="eyebrow">Čtení a zamyšlení</span>
@@ -148,17 +147,6 @@
       <a href="#clanky" class="back-link">← Zpět na všechny články</a>
       <article id="single-article-content" class="prose"></article>
     </section>
-
-        <!-- SEKCE: SLOVNÍK POJMŮ -->
-    <section id="view-slovnik" class="page-section" hidden>
-      <div class="prose">
-        <span class="eyebrow">Přehled výrazů</span>
-        <h1>Slovník pojmů</h1>
-        <p class="lead">Srozumitelné vysvětlení základních pojmů a animistických výrazů bez akademického žargonu a ezoteriky.</p>
-      </div>
-      <div id="slovnik-root"></div>
-    </section>
-
 
   </main>
 
@@ -207,10 +195,9 @@
     </div>
   </div>
 
-  <!-- Načtení obsahu (články a modlitby) -->
+  <!-- Načtení obsahu (články, modlitby a svatyně) -->
   <script src="clanky.js"></script>
   <script src="svatyne.js"></script>
-  <script src="slovnik.js"></script>
 
   <!-- Logika správy souhlasu s cookies, přepínání stránek a vykreslování -->
   <script>
@@ -347,7 +334,6 @@
         'svatyne': document.getElementById('view-svatyne'),
         'clanky': document.getElementById('view-clanky'),
         'clanek': document.getElementById('view-clanek')
-        'slovnik': document.getElementById('view-slovnik')
       };
 
       const navLinks = document.querySelectorAll('.main-nav a');
@@ -467,4 +453,3 @@
   </script>
 </body>
 </html>
-
