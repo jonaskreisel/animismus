@@ -76,6 +76,21 @@ const MODLITBY = [
     nazev: "Duše šimpanze",
     prilezitost: "Při zamyšlení nad blízkostí lidí, zvířat a společenstvím",
     text: "Zdravím tě v tvé živosti, blízkosti a společenské vazbě. Připomínej mi naše společné kořeny v živé přírodě, citlivost ke vztahům i úctu ke každému tvoru, který sdílí tento svět."
+  },
+  {
+    nazev: "Duše Slunce",
+    prilezitost: "Při denním světle, teple nebo hledání jasné síly",
+    text: "Děkuji ti za světlo a teplo, které probouzí den, listy i trpělivý růst všeho živého. Kéž do mého dne vnášíš jasnost, míru a vyrovnanost bez spalujícího spěchu."
+  },
+  {
+    nazev: "Duše Měsíce",
+    prilezitost: "Za soumraku, v noci nebo při ztišení před spánkem",
+    text: "Zdravím tě v klidném světle, proměnlivých fázích i tichu noci. Pomoz mi vnímat přirozený rytmus odpočinku, nechat den odeznít v pokoji a být pozorný i v tlumeném světle."
+  },
+  {
+    nazev: "Duše Země",
+    prilezitost: "Při chůzi po hlíně, trávě nebo vděčnosti za půdu pod nohama",
+    text: "Děkuji ti, Země, za pevnou oporu, úrodnou půdu i tichý koloběh, ve kterém se vrací a znovu rodí život. Kéž k tobě přistupuji s pokorou, péčí a lehkým krokem."
   }
 ];
 
