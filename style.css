@@ -524,3 +524,305 @@ p {
   }
 }
 
+/* =======================================================
+   DIGITÁLNÍ SVATYNĚ (CSS LES, LOUKA A DARY)
+   ======================================================= */
+.svatyne-scena {
+  position: relative;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background-color: #e6ece2;
+  margin-top: 20px;
+}
+
+.scena-nebe {
+  height: 150px;
+  background: linear-gradient(180deg, #dce6da 0%, #eef2e6 75%, #e3eadc 100%);
+}
+
+/* Zadní řada lesa */
+.scena-les-zadni {
+  position: relative;
+  height: 0;
+}
+
+.scena-les-zadni .strom {
+  position: absolute;
+  bottom: -14px;
+  width: 0;
+  height: 0;
+  border-left: 34px solid transparent;
+  border-right: 34px solid transparent;
+  border-bottom: 92px solid #6c8b6e;
+}
+
+.scena-les-zadni .s1 { left: 4%; }
+.scena-les-zadni .s2 { left: 17%; border-bottom-width: 108px; border-left-width: 38px; border-right-width: 38px; }
+.scena-les-zadni .s3 { left: 33%; border-bottom-width: 84px; }
+.scena-les-zadni .s4 { left: 49%; border-bottom-width: 112px; border-left-width: 40px; border-right-width: 40px; }
+.scena-les-zadni .s5 { left: 64%; border-bottom-width: 90px; }
+.scena-les-zadni .s6 { left: 78%; border-bottom-width: 104px; }
+.scena-les-zadni .s7 { left: 90%; border-bottom-width: 82px; }
+
+/* Přední řada lesa */
+.scena-les-predni {
+  position: relative;
+  height: 0;
+}
+
+.scena-les-predni .strom {
+  position: absolute;
+  bottom: -22px;
+  width: 0;
+  height: 0;
+  border-left: 42px solid transparent;
+  border-right: 42px solid transparent;
+  border-bottom: 115px solid #486b4c;
+}
+
+.scena-les-predni .p1 { left: 10%; }
+.scena-les-predni .p2 { left: 27%; border-bottom-width: 126px; border-left-width: 46px; border-right-width: 46px; }
+.scena-les-predni .p3 { left: 54%; border-bottom-width: 118px; }
+.scena-les-predni .p4 { left: 72%; border-bottom-width: 130px; border-left-width: 48px; border-right-width: 48px; }
+.scena-les-predni .p5 { left: 86%; border-bottom-width: 102px; }
+
+/* Louka */
+.scena-louka {
+  position: relative;
+  min-height: 210px;
+  background: linear-gradient(180deg, #7c9d6e 0%, #688a5b 45%, #5b7c4f 100%);
+  padding: 28px 20px 24px;
+  border-top: 2px solid #56774b;
+}
+
+.louka-trava {
+  position: absolute;
+  width: 18px;
+  height: 10px;
+  border-left: 2px solid #49693f;
+  border-right: 2px solid #49693f;
+  border-radius: 50% 50% 0 0;
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.louka-trava.t1 { top: 18px; left: 14%; }
+.louka-trava.t2 { top: 26px; right: 18%; }
+.louka-trava.t3 { bottom: 16px; left: 24%; }
+
+.svatyne-misto-daru {
+  position: relative;
+  z-index: 2;
+  max-width: 680px;
+  margin: 0 auto;
+  min-height: 148px;
+  background-color: rgba(253, 252, 249, 0.88);
+  border: 1px solid rgba(227, 223, 212, 0.9);
+  border-radius: var(--radius);
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.svatyne-prazdno {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+.polozene-dary-grid {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  align-items: center;
+}
+
+.polozeny-dar {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 6px 10px 6px 12px;
+  font-size: 0.92rem;
+  color: var(--text);
+}
+
+.odebrat-dar-btn {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 1.05rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 2px 5px;
+  border-radius: 50%;
+}
+
+.odebrat-dar-btn:hover {
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+/* Výběr darů */
+.svatyne-ovladani {
+  margin-top: 24px;
+}
+
+.svatyne-hlavicka-daru {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.svatyne-akce {
+  display: flex;
+  gap: 8px;
+}
+
+.dary-nabidka {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.dar-tlacitko {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 15px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: var(--text);
+  cursor: pointer;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.dar-tlacitko:hover {
+  border-color: var(--green);
+  background-color: var(--green-soft);
+}
+
+/* CSS ikony jednotlivých darů */
+.dar-ikona {
+  position: relative;
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+/* Kamínek */
+.ikona-kaminek {
+  width: 20px;
+  height: 14px;
+  margin-top: 3px;
+  background: linear-gradient(145deg, #9a9891, #75736c);
+  border-radius: 52% 48% 44% 56% / 60% 55% 45% 40%;
+}
+
+/* Květina */
+.ikona-kvetina .kvet-okveti {
+  position: absolute;
+  inset: 2px;
+  background-color: #f4f1ea;
+  border: 2px solid #d8d0c0;
+  border-radius: 50%;
+}
+
+.ikona-kvetina .kvet-stred {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  width: 8px;
+  height: 8px;
+  background-color: #dfb043;
+  border-radius: 50%;
+}
+
+/* Jablko */
+.ikona-jablko {
+  width: 17px;
+  height: 16px;
+  margin-top: 3px;
+  background: radial-gradient(circle at 35% 35%, #d66853, #b44634);
+  border-radius: 46% 46% 50% 50%;
+}
+
+.ikona-jablko .jablko-listek {
+  position: absolute;
+  top: -4px;
+  right: 3px;
+  width: 7px;
+  height: 4px;
+  background-color: #547a46;
+  border-radius: 0 70% 0 70%;
+}
+
+/* Mrkev */
+.ikona-mrkev {
+  width: 8px;
+  height: 17px;
+  margin-left: 6px;
+  margin-top: 3px;
+  background: linear-gradient(180deg, #df7a30, #c95f1a);
+  border-radius: 45% 45% 50% 50% / 20% 20% 80% 80%;
+  transform: rotate(24deg);
+}
+
+.ikona-mrkev .mrkev-nat {
+  position: absolute;
+  top: -5px;
+  left: 1px;
+  width: 6px;
+  height: 6px;
+  border-left: 2px solid #557b46;
+  border-right: 2px solid #557b46;
+}
+
+/* Med */
+.ikona-med {
+  width: 15px;
+  height: 16px;
+  margin-left: 2px;
+  margin-top: 3px;
+  background: linear-gradient(180deg, #e5a93b, #c8861e);
+  border-radius: 4px 4px 6px 6px;
+  border: 1px solid #b47416;
+}
+
+.ikona-med .med-vicko {
+  position: absolute;
+  top: -3px;
+  left: -1px;
+  width: 15px;
+  height: 4px;
+  background-color: #efe9dc;
+  border: 1px solid #c9bfae;
+  border-radius: 2px;
+}
+
+/* Voda */
+.ikona-voda {
+  width: 14px;
+  height: 14px;
+  margin-left: 3px;
+  margin-top: 4px;
+  background: radial-gradient(circle at 35% 35%, #8ec5d6, #5395ad);
+  border-radius: 0 50% 50% 50%;
+  transform: rotate(45deg);
+}
+
+
