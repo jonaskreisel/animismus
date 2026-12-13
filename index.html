@@ -24,6 +24,7 @@
         <a href="#uvod" data-nav="uvod">Úvod</a>
         <a href="#o-animismu" data-nav="o-animismu">Co je animismus</a>
         <a href="#praxe" data-nav="praxe">Praxe a modlitby</a>
+        <a href="#svatyne" data-nav="svatyne">Svatyně</a>
         <a href="#clanky" data-nav="clanky">Články</a>
       </nav>
     </div>
@@ -122,7 +123,16 @@
       <div id="prayers-list" class="prayers-stack"></div>
     </section>
 
-    <!-- SEKCE 4: ČLÁNKY (SEZNAM) -->
+        <!-- SEKCE: DIGITÁLNÍ SVATYNĚ -->
+    <section id="view-svatyne" class="page-section" hidden>
+      <div class="prose">
+        <span class="eyebrow">Tichý prostor</span>
+        <h1>Svatyně</h1>
+      </div>
+      <div id="svatyne-root"></div>
+    </section>
+
+   <!-- SEKCE 4: ČLÁNKY (SEZNAM) -->
     <section id="view-clanky" class="page-section" hidden>
       <div class="prose">
         <span class="eyebrow">Čtení a zamyšlení</span>
@@ -187,6 +197,7 @@
 
   <!-- Načtení obsahu (články a modlitby) -->
   <script src="clanky.js"></script>
+  <script src="svatyne.js"></script>
 
   <!-- Logika správy souhlasu s cookies, přepínání stránek a vykreslování -->
   <script>
@@ -320,6 +331,7 @@
         'uvod': document.getElementById('view-uvod'),
         'o-animismu': document.getElementById('view-o-animismu'),
         'praxe': document.getElementById('view-praxe'),
+        'svatyne': document.getElementById('view-svatyne'),
         'clanky': document.getElementById('view-clanky'),
         'clanek': document.getElementById('view-clanek')
       };
