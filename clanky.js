@@ -91,6 +91,21 @@ const MODLITBY = [
     nazev: "Duše Země",
     prilezitost: "Při chůzi po hlíně, trávě nebo vděčnosti za půdu pod nohama",
     text: "Děkuji ti, Země, za pevnou oporu, úrodnou půdu i tichý koloběh, ve kterém se vrací a znovu rodí život. Kéž k tobě přistupuji s pokorou, péčí a lehkým krokem."
+  },
+  {
+    nazev: "Duše radosti",
+    prilezitost: "Při prostém potěšení z běžného dne nebo vděčnosti",
+    text: "Děkuji za tichou, nenucenou radost, která nepotřebuje velký rámus ani okázalost. Kéž dokážu vnímat hezké chvíle s lehkostí a dělit se o klid se svým okolím."
+  },
+  {
+    nazev: "Duše knihy",
+    prilezitost: "Při otevření knihy, čtení nebo zamyšlení nad stránkami",
+    text: "Zdravím tě v tichu stránek, slov i lidských myšlenek, které tu zanechaly svou stopu. Pomoz mi číst pozorně, s otevřenou hlavou a s pokorou před tím, co ještě neznám."
+  },
+  {
+    nazev: "Duše deště",
+    prilezitost: "Když prší, po dešti nebo při potřebě zklidnění a očisty",
+    text: "Děkuji ti, dešti, za vláhu, která zavlažuje půdu, listy i kořeny. Kéž přinášíš úlevu, ztišení a čistý prostor v místech, kde bylo příliš sucha a spěchu."
   }
 ];
 
@@ -347,6 +362,82 @@ const CLANKY = [
 
       <h3>Když stačí jen vnímat a poděkovat</h3>
       <p>Stačí se na chvíli zastavit, podívat se s pozorností a jít dál. Svět kolem nás zůstane bohatší, klidnější a přirozenější – a my s ním.</p>
+    `
+  },
+  {
+    id: "kdyz-vec-doslouzi-opravit-darovat-nebo-rozloucit-se",
+    nazev: "Když věc doslouží: opravit, darovat nebo rozloučit se",
+    datum: "Město, domov a věci",
+    obrazek: "",
+    perex: "Praktický a klidný pohled na věci, které už nepotřebujeme, a na to, proč neházet všechno jen do koše.",
+    obsah: `
+      <p>Každý předmět má svůj čas. Některý se opotřebuje, jiný už přestane sedět našemu životu. Zvyk hodit všechno bez přemýšlení do koše ale často přichází příliš rychle – přitom za mnohou věcí je kus práce, materiálu i každodenního soužití.</p>
+
+      <h3>1. Zkusit opravit nebo dát druhý dech</h3>
+      <p>Uvolněný knoflík, povolený šroubek, natržený šev nebo prasklina, která ničemu nevadí. Oprava není jen úspora peněz – je to tichý projev úcty k tomu, co nám sloužilo, i vědomí, že ne všechno musí být hned nové.</p>
+
+      <h3>2. Darovat dál, kde může posloužit</h3>
+      <p>Když věc už nepotřebuješ, ale pořád je v dobrém stavu, může udělat radost někomu jinému nebo posloužit na jiném místě. Předat věc dál je mnohem přirozenější než ji nechat ležet ladem nebo ji vyhodit z lehkovážnosti.</p>
+
+      <h3>3. Klidné rozloučení na konci cesty</h3>
+      <p>Když už věc opravdu doslouží a oprava nemá smysl, nezbývá než se s ní rozloučit věcně a s klidem – vytřídit, co lze třídit, odnést na správné místo a v duchu poděkovat za to, co odvedla. Bez patosu, ale s respektem.</p>
+    `
+  },
+  {
+    id: "bourka-vitr-a-dest-v-ocich-animismu",
+    nazev: "Bouřka, vítr a déšť v očích animismu",
+    datum: "Příroda a krajina",
+    obrazek: "",
+    perex: "Jak vnímat silné přírodní jevy s respektem a pokorou místo strachu nebo lhostejnosti.",
+    obsah: `
+      <p>Když fouká silný vítr, lije jako z konve nebo se nad krajinou přežene bouřka, reagujeme často dvěma extrémy: buď nás přepadne napětí a strach, nebo to odbudeme jako „špatné počasí“, které nám jen kazí plány.</p>
+
+      <h3>Síla, kterou neřídíme</h3>
+      <p>Počasí a živly nám názorně připomínají, že svět není pod naší kontrolou. Vítr ohýbá koruny stromů, déšť smývá prach a sytí půdu, bouřka připomíná syrovou energii přírody. Být v takové chvíli v pokoře znamená nebrat si to osobně a nevyžadovat, aby se svět pořád přizpůsoboval našim představám.</p>
+
+      <h3>Respekt a bezpečí zároveň</h3>
+      <p>Úcta k živlům neznamená riskovat nebo být neopatrný – pod vysokými stromy v silné bouřce nikdo rozumný nestojí. Znamená vnímat přírodní síly střízlivě, s respektem k jejich moci a s vědomím, že jsme součástí stejného přírodního řádu.</p>
+
+      <h3>Po bouři přichází klid</h3>
+      <p>Když déšť ustane nebo vítr utichne, vzduch bývá čistší a okolí působí tišeji. Všimnout si té proměny je jednoduchý návrat k přítomnosti – ať už vnímáš živly duchovně, nebo čistě věcně jako součást přírody.</p>
+    `
+  },
+  {
+    id: "jak-mluvit-o-animismu-s-lidmi-kteri-maji-jine-nazory",
+    nazev: "Jak mluvit o animismu s lidmi, kteří mají jiné názory",
+    datum: "Každodenní praxe",
+    obrazek: "",
+    perex: "Jednoduše, věcně a bez obhajování, když se téma otevře v rozhovoru.",
+    obsah: `
+      <p>Slovo „animismus“ může u někoho vyvolat úsměv, u jiného nepochopení nebo představu podivných rituálů. Právě proto se vyplatí mluvit o něm klidně, obyčejně a bez snahy kohokoli přesvědčovat nebo obhajovat.</p>
+
+      <h3>Začni u běžného chování, ne u nálepek</h3>
+      <p>Většina lidí snadno pochopí, když řekneš, že máš rád klid v lese, nechceš po sobě nechávat nepořádek, vážíš si starých míst a věcí a snažíš se žít ohleduplně. To je srozumitelné každému, ať už používá slovo animismus, nebo ne.</p>
+
+      <h3>Nepotřebuješ nikoho přesvědčovat</h3>
+      <p>Animismus není kampaň ani soutěž o to, kdo má pravdu. Když někdo vnímá svět čistě materiálně nebo jinak než ty, není potřeba se hádat. Klidný rozhovor bez dogmat bývá mnohem otevřenější než snaha o dokonalou definici.</p>
+
+      <h3>Upřímnost místo velkých slov</h3>
+      <p>Když mluvíš o tom, co dává smysl tobě – třeba o poděkování u pramene, o úctě k řemeslu nebo o klidu v běžném dni – přirozeně odpadá napětí. Stačí být srozumitelný a nohama na zemi.</p>
+    `
+  },
+  {
+    id: "veci-ktere-s-nami-ziji-kazdy-den",
+    nazev: "Věci, které s námi žijí každý den",
+    datum: "Město, domov a věci",
+    obrazek: "",
+    perex: "Klíče, hrnek, stůl, kabát nebo sešit: proč se vyplatí zacházet s běžnými předměty slušně.",
+    obsah: `
+      <p>Každý den bereme do ruky desítky obyčejných věcí, nad kterými většinou ani nepřemýšlíme. Hledáme klíče, odkládáme hrnek, opíráme se o stůl, oblékáme kabát nebo otevíráme sešit. Jsou to tiché součásti našeho dne.</p>
+
+      <h3>Slušnost k tomu, co nám slouží</h3>
+      <p>Když věci s klidem položíme na své místo, nerozhazujeme je kolem sebe a chováme se k nim šetrně, ulevuje to nejen jim, ale i naší vlastní hlavě. Méně ztracených věcí, méně zbytečného ničení a víc pořádku kolem sebe.</p>
+
+      <h3>Drobné návyky, které mění atmosféru</h3>
+      <p>Není v tom žádná věda ani kouzlo. Stačí si uvědomit, že každý předmět něco stál – čas, práci jiných lidí i přírodní zdroje. Slušné zacházení s běžnými věcmi je prostý projev míry a vděčnosti v každodenním životě.</p>
+
+      <h3>Tichý pořádek v běžném dni</h3>
+      <p>Když se k věcem kolem sebe chováme s respektem, přenáší se ten klid i do toho, jak jednáme s místy a lidmi. Začíná to u maličkostí, které máme přímo v ruce.</p>
     `
   }
 ];
