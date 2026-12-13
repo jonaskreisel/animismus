@@ -26,6 +26,7 @@
         <a href="#praxe" data-nav="praxe">Praxe a modlitby</a>
         <a href="#svatyne" data-nav="svatyne">Svatyně</a>
         <a href="#clanky" data-nav="clanky">Články</a>
+        <a href="#slovnik" data-nav="slovnik">Slovník pojmů</a>
       </nav>
     </div>
   </header>
@@ -148,6 +149,17 @@
       <article id="single-article-content" class="prose"></article>
     </section>
 
+        <!-- SEKCE: SLOVNÍK POJMŮ -->
+    <section id="view-slovnik" class="page-section" hidden>
+      <div class="prose">
+        <span class="eyebrow">Přehled výrazů</span>
+        <h1>Slovník pojmů</h1>
+        <p class="lead">Srozumitelné vysvětlení základních pojmů a animistických výrazů bez akademického žargonu a ezoteriky.</p>
+      </div>
+      <div id="slovnik-root"></div>
+    </section>
+
+
   </main>
 
   <footer class="site-footer">
@@ -198,6 +210,7 @@
   <!-- Načtení obsahu (články a modlitby) -->
   <script src="clanky.js"></script>
   <script src="svatyne.js"></script>
+  <script src="slovnik.js"></script>
 
   <!-- Logika správy souhlasu s cookies, přepínání stránek a vykreslování -->
   <script>
@@ -334,6 +347,7 @@
         'svatyne': document.getElementById('view-svatyne'),
         'clanky': document.getElementById('view-clanky'),
         'clanek': document.getElementById('view-clanek')
+        'slovnik': document.getElementById('view-slovnik')
       };
 
       const navLinks = document.querySelectorAll('.main-nav a');
