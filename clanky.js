@@ -257,5 +257,43 @@ const CLANKY = [
       <h3>Etika v běžném dni</h3>
       <p>Nejde o velké ideály na papíře, ale o obyčejné chování: jak zacházíme s lesem, když jdeme na procházku, jak se staráme o starý dům nebo obyčejný předmět, jak mluvíme a jak nasloucháme. Tam, kde roste úcta a klid, se žije lépe všem.</p>
     `
+  },
+  {
+    id: "porovnani-animismu-a-sintoismu",
+    nazev: "Porovnání animismu a šintoismu",
+    datum: "Souvislosti a inspirace",
+    obrazek: "",
+    perex: "Oba přístupy spojuje úcta k přírodě a místům, ale každý má jiný kořen i podobu. Podívejme se na rozdíly i blízkost střízlivě a přehledně.",
+    obsah: `
+      <p>Při přemýšlení o animismu se často objevuje srovnání se šintoismem – tradiční japonskou cestou, ve které hraje velkou roli úcta k přírodě, předkům i posvátným místům. Obě tradice mají mnoho společného, ale nejsou totéž.</p>
+
+      <h3>Co mají společné</h3>
+      <p>Jak animismus, tak šintoismus vnímají svět kolem nás citlivě a s respektem. Les, řeka, skála nebo starý strom nejsou jen obyčejným materiálem, ale něčím, k čemu přistupujeme s úctou, vděčností a vnímavostí. V obou přístupech hraje důležitou roli vztah k místu, čistota a klid.</p>
+
+      <h3>V čem se liší</h3>
+      <p>Animismus je široký způsob vnímání světa, který nemá jednu kulturu, svatyni ani pevný řád. Může mít duchovní podobu (duše ve všem) i čistě sekulární podobu (úcta k přírodě a památkám bez nadpřirozena). Šintoismus je naproti tomu konkrétní historická a kulturní tradice spjatá s Japonskem, jeho svatyněmi, rituály a představou <em>kami</em>.</p>
+
+      <h3>Co si z toho vzít pro běžný život</h3>
+      <p>Nemusíš se stát šintoistou ani napodobovat cizí rituály, aby tě inspirovala klidná úcta k přírodě, k místům i k věcem, které ti slouží. Stačí převést tenhle postoj do vlastního prostředí a do vlastního každodenního míru.</p>
+    `
+  },
+  {
+    id: "animisticky-smysl-zivota",
+    nazev: "Animistický smysl života",
+    datum: "Zamyšlení",
+    obrazek: "",
+    perex: "Smysl života nemusí být jedna velká záhada. Z animistického pohledu spočívá v dobrém vztahu k živému světu, v míru a v pozornosti k přítomnosti.",
+    obsah: `
+      <p>Otázka po smyslu života bývá někdy těžká a svazující, jako by člověk musel najít nějaké jediné velké poslání. Animismus na ni odpovídá mnohem prostěji a lidštěji: smysl nevzniká v odtržení od světa, ale v tom, jak se k němu vztahujeme.</p>
+
+      <h3>Být součástí živého celku</h3>
+      <p>Nejsme izolované bytosti stojící mimo přírodu a dění kolem sebe. Jsme součástí živého společenství – stromů, vod, zvířat, půdy, měst, památek i dalších lidí. Když tohle vnímáme, přestáváme být jen diváky nebo spotřebiteli a stáváme se vnímavými účastníky života.</p>
+
+      <h3>Péče, vděčnost a klid</h3>
+      <p>Smysl se ukazuje v obyčejných věcech: v tiché vděčnosti za domov, vodu, jídlo i zdraví, v šetrném chování k okolí, v laskavosti a ve snaze nechat po sobě víc klidu než nepořádku. Ať už to prožíváš duchovně přes duši ve všem, nebo čistě sekulárně jako přirozenou úctu k životu, pořád jde o totéž – žít v souladu a míru.</p>
+
+      <h3>Tady a teď</h3>
+      <p>Animistický smysl života se neodehrává až někde v daleké budoucnosti. Je přítomný pokaždé, když zpomalíš, podíváš se kolem sebe bez spěchu a projevíš úctu tomu, co právě žije a stojí před tebou.</p>
+    `
   }
 ];
