@@ -439,5 +439,100 @@ const CLANKY = [
       <h3>Tichý pořádek v běžném dni</h3>
       <p>Když se k věcem kolem sebe chováme s respektem, přenáší se ten klid i do toho, jak jednáme s místy a lidmi. Začíná to u maličkostí, které máme přímo v ruce.</p>
     `
+  },
+  {
+    id: "co-delat-kdyz-v-prirode-najdes-odpadky",
+    nazev: "Co dělat, když v přírodě najdeš odpadky",
+    datum: "Pro úplné laiky",
+    obrazek: "",
+    perex: "Obyčejná plechovka, plast nebo papírek v lese či u potoka. Jak se k tomu postavit věcně, bezpečně a bez zbytečného rozčilování.",
+    obsah: `
+      <p>Každý, kdo chodí na procházky do lesa, na louku nebo kolem řeky, dříve či později narazí na odpadky. Plechovka od nápoje, plastový obal, kapesník nebo rozbité sklo dokážou zkazit dojem z jinak klidného místa.</p>
+
+      <h3>Zhodnoť situaci a bezpečnost</h3>
+      <p>Nejdřív se podívej, o co jde. Obyčejný papírek, plastovou lahev nebo plechovku, na kterou pohodlně dosáhneš, často stačí sebrat a odnést do nejbližšího koše. Naopak u ostrého skla, těžkých kusů, nebezpečných látek nebo nepořádku na nepřístupném místě je lepší být opatrný a nechat to být nebo upozornit správce či obec.</p>
+
+      <h3>Bez hněvu a kázání</h3>
+      <p>Zlost nad tím, že někdo nechal odpadky ležet, jen bere energii. Prostý odnesený obal je tichý, konkrétní krok – ať už to vnímáš jako úctu k živému světu a místu, nebo čistě prakticky jako péči o společné okolí, kam chodíš dýchat a odpočívat.</p>
+
+      <h3>Nenechat po sobě nic navíc</h3>
+      <p>Základ zůstává pořád stejný: co si s sebou do přírody přineseš, to si také odneseš. Když se přidá občasné sebrání drobného odpadku, místo se hned trochu nadechne.</p>
+    `
+  },
+  {
+    id: "porovnani-animismu-a-new-age",
+    nazev: "Porovnání animismu a new age",
+    datum: "Souvislosti a inspirace",
+    obrazek: "",
+    perex: "Oba směry se někdy mluví o přírodě, energii nebo vnitřním naladění, ale v základu stojí na úplně jiném přístupu.",
+    obsah: `
+      <p>Když někdo mluví o úctě k přírodě nebo o vnímání okolního světa, druzí si to občas spletou s proudem zvaným New Age. Na první pohled se mohou dotýkat podobných témat, ale ve skutečnosti jde o dva odlišné světy.</p>
+
+      <h3>Co mají společného</h3>
+      <p>Oba přístupy často kladou důraz na citlivější vnímání okolí, na práci s pozorností a na to, že člověk není jen strojem na výkon. V obojím se objevuje snaha zpomalit a všímat si víc, než co je na povrchu.</p>
+
+      <h3>V čem se liší</h3>
+      <p>New Age bývá často propojené s komerční nabídkou, kurzy, „vysokými vibracemi“, krystaly, anděly nebo zaručenými návody na životní úspěch. Animismus na webu <strong>animismus.eu</strong> nic takového nenabízí. Stojí na obyčejném vztahu k přírodě, místům, organismům a věcem – buď s duchovním vnímáním duše, nebo čistě sekulárně bez nadpřirozena, s důrazem na klid, míru a pokoru.</p>
+
+      <h3>Noha na zemi místo slibů</h3>
+      <p>Animismus neslibuje kouzla ani rychlé proměny života. Místo toho nabízí prostou věc: větší slušnost, vděčnost a pozornost ke světu, ve kterém skutečně žijeme.</p>
+    `
+  },
+  {
+    id: "jak-vysvetlit-animismus-kamaradovi-nebo-rodine-v-jedne-minute",
+    nazev: "Jak vysvětlit animismus kamarádovi nebo rodině v jedné minutě",
+    datum: "Pro úplné laiky",
+    obrazek: "",
+    perex: "Pár jednoduchých vět, když se někdo zeptá, co tě na tom baví.",
+    obsah: `
+      <p>Když se tě někdo zeptá, co tě na animismu baví, nepotřebuješ dlouhou přednášku ani cizí pojmy. Stačí pár obyčejných vět, ze kterých je hned jasné, o co jde.</p>
+
+      <h3>Krátká odpověď na půl minuty</h3>
+      <p>„Je to pro mě hlavně způsob, jak se dívat na svět kolem sebe s větším respektem. Neberu les, řeku, zvířata, staré domy ani běžné věci jen jako kulisu nebo věci na jedno použití, ale jako součást živého světa, ke které se chovám slušně.“</p>
+
+      <h3>Když se ptají dál</h3>
+      <p>„Nemusíš u toho věřit v žádné víly ani chodit do žádné církve. Někdo to cítí duchovně, že věci a místa mají svou duši nebo přítomnost, a někdo to bere čistě věcně – že jsme součástí přírody a dává smysl chovat se šetrně a s mírou.“</p>
+
+      <h3>Hlavně přirozeně</h3>
+      <p>Nejlepší vysvětlení bývá stejně klidné jako samotný přístup. Když mluvíš obyčejně a bez snahy kohokoli poučovat, druzí to většinou pochopí mnohem snáz.</p>
+    `
+  },
+  {
+    id: "proc-nepotrebujete-zadne-specialni-pomucky-ani-knihy",
+    nazev: "Proč nepotřebujete žádné speciální pomůcky ani knihy",
+    datum: "Pro úplné laiky",
+    obrazek: "",
+    perex: "Začít jde úplně naprázdno, jen s otevřenýma očima.",
+    obsah: `
+      <p>U spousty koníčků nebo směrů se hned na začátku řeší, co si koupit, jakou knihu přečíst nebo jaké vybavení si pořídit. U animismu nic takového nepotřebuješ. Můžeš začít úplně naprázdno.</p>
+
+      <h3>Stačí vyjít ven nebo se rozhlédnout</h3>
+      <p>Potřebuješ jen chvilku času a pozornost. Můžeš se zastavit u starého stromu v parku, podívat se na tekoucí vodu, vnímat ticho ve svém pokoji nebo si jen uvědomit, že věci kolem tebe něco stály.</p>
+
+      <h3>Žádné povinné čtení ani rituály</h3>
+      <p>Knihy mohou být fajn inspirací, ale nejsou podmínkou. Stejně tak nepotřebuješ žádné zvláštní předměty, kadidlo ani složité postupy. Obyčejné zastavení a tiché poděkování funguje kdekoli.</p>
+
+      <h3>Jednoduchost, která nezahlcuje</h3>
+      <p>Když odpadne shánění pomůcek a pravidel, zůstane jen to podstatné: klidný vztah k okolí a chuť vnímat svět o něco pozorněji než včera.</p>
+    `
+  },
+  {
+    id: "co-animismus-neni-rychly-prehled-bez-mlzeni",
+    nazev: "Co animismus není: rychlý přehled bez mlžení",
+    datum: "Pro úplné laiky",
+    obrazek: "",
+    perex: "Proč nejde o církev, sektu, horoskop ani módní esoteriku.",
+    obsah: `
+      <p>Když slyšíme nové slovo, často si k němu domyslíme věci, které s ním nesouvisí. Tady je rychlý přehled toho, co animismus v tomto pojetí není.</p>
+
+      <h3>Není to církev ani sekta</h3>
+      <p>Nemá žádné vedení, členství, vstupní rituály, příkazy ani vyžadování víry. Nikdo nikomu neříká, co si má myslet nebo jak se má chovat.</p>
+
+      <h3>Není to horoskop ani věštění</h3>
+      <p>Nejde o předpovídání budoucnosti, výklad znamení ani hledání skrytých zpráv ve všem, co se stane. Pozornost míří k přítomnému okamžiku a ke slušnému vztahu k okolí.</p>
+
+      <h3>Není to módní esoterika</h3>
+      <p>Tady se neprodávají zaručené návody na štěstí, „energie“ ani kouzelné formule. Animismus stojí na prosté úctě k přírodě, místům, organismům a věcem – ať už s duchovním vnímáním duše, nebo čistě sekulárně bez nadpřirozena.</p>
+    `
   }
 ];
