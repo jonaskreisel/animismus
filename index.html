@@ -27,6 +27,7 @@
         <a href="#svatyne" data-nav="svatyne">Svatyně</a>
         <a href="#clanky" data-nav="clanky">Články</a>
         <a href="#slovnik" data-nav="slovnik">Slovník pojmů</a>
+        <a href="#faq" data-nav="faq">FAQ</a>
         <a href="#o-webu" data-nav="o-webu">O webu</a>
       </nav>
     </div>
@@ -160,7 +161,12 @@
       <div id="slovnik-root"></div>
     </section>
 
-    <!-- SEKCE 6: O WEBU -->
+    <!-- SEKCE 6: FAQ -->
+    <section id="view-faq" class="page-section" hidden>
+      <div id="faq-root"></div>
+    </section>
+
+    <!-- SEKCE 7: O WEBU -->
     <section id="view-o-webu" class="page-section" hidden>
       <div id="o-webu-root"></div>
     </section>
@@ -212,10 +218,11 @@
     </div>
   </div>
 
-  <!-- Načtení obsahu (články, modlitby, svatyně, slovník a o webu) -->
+  <!-- Načtení obsahu (články, modlitby, svatyně, slovník, FAQ a o webu) -->
   <script src="clanky.js"></script>
   <script src="svatyne.js"></script>
   <script src="slovnik.js"></script>
+  <script src="faq.js"></script>
   <script src="o-webu.js"></script>
 
   <!-- Logika správy souhlasu s cookies, přepínání stránek a vykreslování -->
@@ -354,6 +361,7 @@
         'clanky': document.getElementById('view-clanky'),
         'clanek': document.getElementById('view-clanek'),
         'slovnik': document.getElementById('view-slovnik'),
+        'faq': document.getElementById('view-faq'),
         'o-webu': document.getElementById('view-o-webu')
       };
 
