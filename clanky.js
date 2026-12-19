@@ -106,6 +106,21 @@ const MODLITBY = [
     nazev: "Duše deště",
     prilezitost: "Když prší, po dešti nebo při potřebě zklidnění a očisty",
     text: "Děkuji ti, dešti, za vláhu, která zavlažuje půdu, listy i kořeny. Kéž přinášíš úlevu, ztišení a čistý prostor v místech, kde bylo příliš sucha a spěchu."
+  },
+  {
+    nazev: "Duše včely",
+    prilezitost: "U rozkvetlé louky, stromu nebo při zamyšlení nad drobnou prací",
+    text: "Zdravím tě, včelo, v tvé tiché vytrvalosti a souhře s květy. Připomínej mi, že i drobný, každodenní příspěvek drží společenství při životě, a uč mě brát jen s mírou."
+  },
+  {
+    nazev: "Duše tučňáka",
+    prilezitost: "V chladu, při soudržnosti nebo při hledání klidné rovnováhy",
+    text: "Zdravím tě, tučňáku, v tvé klidné vytrvalosti uprostřed mrazu a větru. Uč mě držet pohromadě s blízkými, neztrácet důstojnost ani v těžších podmínkách a umět si najít svůj rytmus."
+  },
+  {
+    nazev: "Duše orla",
+    prilezitost: "Na vyhlídce, v otevřené krajině nebo při potřebě nadhledu",
+    text: "Zdravím tě, orle, v tvém klidném pohledu do dálky i v úctě k prostoru, kterým létáš. Pomoz mi odlišit podstatné od malicherného spěchu a zůstat přitom pevně spojený se zemí."
   }
 ];
 
@@ -533,6 +548,63 @@ const CLANKY = [
 
       <h3>Není to módní esoterika</h3>
       <p>Tady se neprodávají zaručené návody na štěstí, „energie“ ani kouzelné formule. Animismus stojí na prosté úctě k přírodě, místům, organismům a věcem – ať už s duchovním vnímáním duše, nebo čistě sekulárně bez nadpřirozena.</p>
+    `
+  },
+  {
+    id: "animismus-a-buh",
+    nazev: "Animismus a Bůh",
+    datum: "Teologické zamyšlení",
+    obrazek: "",
+    perex: "Podle mého animistického pohledu není jeden nadřazený Bůh – všechny duše jsou si duchovně rovny.",
+    obsah: `
+      <p>Když se řekne „Bůh“, většina lidí si automaticky vybaví jednu nejvyšší autoritu někde nad světem – tvůrce, soudce a vládce, kterému je všechno ostatní podřízené. V animistickém pohledu, jak ho vnímám tady, takový model nedává smysl. Nejde o absenci úcty ani o popírání hloubky života, ale o jinou mapu: <strong>není tu jeden nadřazený Bůh, protože všechny duše jsou si duchovně rovny.</strong></p>
+
+      <h3>Konec pyramidy</h3>
+      <p>Tradiční monoteismus často staví svět do hierarchie: nahoře je Bůh, pod ním lidé, níž zvířata a úplně na okraji rostliny, kameny nebo místa. Jakmile se ale podíváš na svět animisticky, tahle pyramida se rozpadá. Starý dub, řeka, včela na květu, starý dům i člověk nevypadají jako „nižší“ a „vyšší“ patra téhož skladu. Rovnost duší neznamená, že je všechno stejné, ale že nikdo nemá výsadní právo povyšovat se nad ostatní.</p>
+
+      <h3>Duchovní i sekulární čtení</h3>
+      <p>Duchovní čtenář může vnímat svět jako společenství rovnocenných duší a přítomností, které nepotřebuje žádného monarchy. Sekulární čtenář slovo Bůh nepotřebuje vůbec a rozumí tomu jako odmítnutí jakékoli nadřazenosti člověka nad přírodou – i bez víry v duše dává smysl chovat se k živému světu pokorně a rovnoměrně.</p>
+
+      <h3>Dopad na všední den</h3>
+      <p>Představa jednoho nadřazeného Boha často vede k poslušnosti shora dolů. Rovnost duší vede spíš k sousedství, míře a vděčnosti bez prosebnictví – k uznání, že svět drží pohromadě díky mnoha hlasům najednou.</p>
+    `
+  },
+  {
+    id: "porovnani-dzinismu-a-animismu",
+    nazev: "Porovnání džinismu a animismu",
+    datum: "Souvislosti a inspirace",
+    obrazek: "",
+    perex: "Oba přístupy berou živý svět vážně, ale liší se svým učením, řádem i vztahem k přírodě a věcem.",
+    obsah: `
+      <p>Při přemýšlení o vztahu k živým tvorům a o nenásilí se někdy objeví zmínka o džinismu – staré indické tradici, pro kterou je klíčová úcta ke všemu živému a zásada <em>ahimsá</em> (neškodění). S animismem má blízké body, ale v základu jde o dva odlišné přístupy.</p>
+
+      <h3>Co mají společné</h3>
+      <p>Oba pohledy odmítají bezohledné zacházení se světem a kladou důraz na citlivost, zdrženlivost a vědomí, že lidské činy mají dopad daleko za hranice našeho vlastního těla.</p>
+
+      <h3>V čem se liší</h3>
+      <p>Džinismus je ucelená náboženská a filozofická tradice s konkrétní naukou o karmě, askezi, duchovním osvobození a přísnými pravidly. Animismus na webu <strong>animismus.eu</strong> nemá církevní řád ani závazná dogmata; zahrnuje jak duchovní vnímání duší (včetně míst a lidských děl), tak čistě sekulární respekt k přírodě bez nadpřirozena.</p>
+
+      <h3>Co si z toho vzít</h3>
+      <p>Nemusíš přijímat džinistický řád, aby tě oslovila opatrnost a pokora. Stačí vnímat, že ohleduplnost má smysl v obyčejném, každodenním měřítku.</p>
+    `
+  },
+  {
+    id: "je-mozne-absolutni-nenasili",
+    nazev: "Je možné absolutní nenásilí?",
+    datum: "Teologické zamyšlení",
+    obrazek: "",
+    perex: "Každý pobyt ve světě zanechává stopu. Zralý postoj proto nestojí na iluzi čistých rukou, ale na míře a péči i o sebe sama.",
+    obsah: `
+      <p>Představa absolutního nenásilí zní lákavě: projít životem tak, aby nikdo a nic neutrpělo ani nejmenší újmu. V živém světě je ale taková čistota prakticky nemožná – a snaha o ni často naráží na samotnou povahu existence.</p>
+
+      <h3>Biologické a prostorové tření</h3>
+      <p>Chůze po louce, oprava starého domu, dýchání i samotné přežití do okolí nějak zasahují. Rozklad jednoho organismu živí další a i péče o krajinu někdy vyžaduje zásah. Kde „nenásilí“ sklouzne do pasivity nebo popírání, často se jen přestáváme dívat na skutečné následky.</p>
+
+      <h3>Strach z ublížení jako ublížení sobě</h3>
+      <p>Přehnaný strach z ublížení je sám druhem ublížení sobě. Když se člověk ze snahy o dokonalou nevinu sevře, potlačuje vlastní potřeby, zanedbává tělo nebo se bojí žít, popírá vlastní místo v živém společenství. V duchovní rovině to znamená opomenout vlastní duši mezi rovnocennými dušemi, v sekulární ztratit rovnováhu, která je součástí téhož celku.</p>
+
+      <h3>Míra místo absolutna</h3>
+      <p>Místo honby za dokonalým štítem dávají větší smysl střízlivé otázky: Je to nutné? Dá se to udělat šetrněji? A dokážu se k sobě chovat stejně slušně jako ke zbytku světa?</p>
     `
   }
 ];
