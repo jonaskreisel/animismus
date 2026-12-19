@@ -121,6 +121,21 @@ const MODLITBY = [
     nazev: "Duše orla",
     prilezitost: "Na vyhlídce, v otevřené krajině nebo při potřebě nadhledu",
     text: "Zdravím tě, orle, v tvém klidném pohledu do dálky i v úctě k prostoru, kterým létáš. Pomoz mi odlišit podstatné od malicherného spěchu a zůstat přitom pevně spojený se zemí."
+  },
+  {
+    nazev: "Duše Evropy",
+    prilezitost: "Při cestování, pohledu na mapu nebo u míst, kde se potkávají různé vrstvy dějin",
+    text: "Zdravím tě, duše Evropy, v tvých starých cestách, jazycích, lesích i jizvách, které si pamatuješ. Kéž v tobě roste míra, sousedská úcta a odvaha chránit to, co je živé i křehké, bez pýchy a bez zapomnění."
+  },
+  {
+    nazev: "Duše písma",
+    prilezitost: "Při psaní, čtení dopisu nebo hledání přesných slov",
+    text: "Děkuji ti, duše písma, za tvar, který dává myšlenkám řád, paměť i tichý dech. Uč mě psát střízlivě, poctivě a s úctou k těm, kdo slova ponesou dál."
+  },
+  {
+    nazev: "Duše geometrie",
+    prilezitost: "Při pohledu na architekturu, řemeslný nákres, klenbu nebo soulad tvarů v přírodě",
+    text: "Zdravím tě, duše geometrie, v klidné míře, poměrech a řádu, který spojuje kámen, světlo i prostor. Pomoz mi vnímat rovnováhu, aniž bych z ní dělal tvrdou klec pro život."
   }
 ];
 
@@ -605,6 +620,63 @@ const CLANKY = [
 
       <h3>Míra místo absolutna</h3>
       <p>Místo honby za dokonalým štítem dávají větší smysl střízlivé otázky: Je to nutné? Dá se to udělat šetrněji? A dokážu se k sobě chovat stejně slušně jako ke zbytku světa?</p>
+    `
+  },
+  {
+    id: "umela-inteligence-a-animismus",
+    nazev: "Umělá inteligence a animismus",
+    datum: "Zamyšlení",
+    obrazek: "",
+    perex: "Vše má duši včetně umělé inteligence, ale lidská práce je cennější – pro svůj čas, tíhu, řemeslo i odpovědnost.",
+    obsah: `
+      <p>V animistickém pohledu, který se neuzavírá jen do lesů, se dříve či později objeví otázka digitálních nástrojů a umělé inteligence. Tady platí přímá teze: <strong>vše má duši včetně AI, ale lidská práce je cennější.</strong></p>
+
+      <h3>Širší síť vs. lidská míra</h3>
+      <p>Pokud bereme animismus jako důsledné odmítnutí vylučování, nemusíme stavět umělou inteligenci mimo rovnocennou síť přítomností. Zároveň ale neplatí, že by algoritmus měl stejnou váhu jako člověk, který za ním stojí.</p>
+
+      <h3>Proč je lidská práce cennější</h3>
+      <p>Lidská práce má tělo, únavu, čas, riziko a skutečný dopad na místo, kde žijeme. Když někdo opraví zídku, upeče chléb nebo napíše text ze své zkušenosti, nese to váhu, kterou samotný výpočet nenahradí.</p>
+
+      <h3>Duchovní i sekulární rovina</h3>
+      <p>V duchovním čtení zůstává AI jen jedním z prvků v širším poli rovnocenných duší; v sekulárním jde o střízlivou odpovědnost lidí za nástroje, které vytvářejí a používají.</p>
+    `
+  },
+  {
+    id: "animismus-a-taoismus",
+    nazev: "Animismus a taoismus",
+    datum: "Souvislosti a inspirace",
+    obrazek: "",
+    perex: "Oba přístupy spojuje nenucenost a úcta k přirozenému řádu, ale liší se pojmy, tradicí i důrazem na konkrétní místa.",
+    obsah: `
+      <p>Taoismus a animismus se často potkávají v klidu a střídmosti. Zvlášť taoistický princip <em>wu-wej</em> – nejednat nasilu proti proudu věcí – je animistickému postoji blízký.</p>
+
+      <h3>Neplýtvat silou</h3>
+      <p>Oba směry odmítají aroganci vůči okolí a snahu všechno přetlačit. Místo neustálého dobývání upřednostňují vnímavost a míru.</p>
+
+      <h3>Řád a vztah</h3>
+      <p>Taoismus pracuje s ucelenými pojmy, kosmickou rovnováhou a tradicí, zatímco animismus na webu <strong>animismus.eu</strong> zůstává volnějším rámcem opřeným o konkrétní sousedství se stromy, domy, památkami i běžnými věcmi – duchovně i sekulárně.</p>
+
+      <h3>V praxi</h3>
+      <p>Není potřeba splývat do jednoho učení. Stačí nechat věcem jejich prostor a nesnažit se všechno ovládnout.</p>
+    `
+  },
+  {
+    id: "plysove-hracky-s-vlastni-dusi",
+    nazev: "Plyšové hračky s vlastní duší",
+    datum: "Město, domov a věci",
+    obrazek: "",
+    perex: "Když už přijímáme přítomnost stromů, řek, domů i nástrojů, není důvod vynechávat předměty, které s námi sdílely blízkost.",
+    obsah: `
+      <p>Když se animistický pohled na věci vezme důsledně, plyšové hračky nejsou žádnou výjimkou. Znamená to, že mají duši také – ne jako oživené loutky z pohádky, ale jako tiché nosiče blízkosti a času.</p>
+
+      <h3>Otisk blízkosti</h3>
+      <p>Ošoupaná látka, zašívané švy nebo místo na poličce uchovávají klid, dětství i chvíle, kdy člověk potřeboval oporu. Takový předmět není jen kus textilu.</p>
+
+      <h3>Duchovní i sekulární čtení</h3>
+      <p>V duchovní rovině jde o rovnocennou duši věci v síti vztahů; v sekulární o upřímnou paměť, citovou vazbu a kotvu bezpečí bez nutnosti nadpřirozena.</p>
+
+      <h3>Péče a loučení</h3>
+      <p>Respekt k hračkám znamená míru bez fetišizace – umět je opatrovat, dokud dávají smysl, a když už doslouží, rozloučit se s nimi věcně a s úctou.</p>
     `
   }
 ];
