@@ -231,7 +231,7 @@ const CLANKY = [
     obrazek: "",
     perex: "Kolem animismu koluje spousta nepřesností. Pojďme si ujasnit, co animismus není a proč se vyplatí dívat se na něj střízlivě.",
     obsah: `
-      <p>Když se řekne „animismus“, spousta lidí si pod tím představí ledacos. Od pravěkých rituálů přes tajemné kouzla až po směsici různých módních trendů. Tady je několik nejčastějších mýtů, které je dobré uvést na pravou míru.</p>
+      <p>Když se řekne „animismus“, spousta lidí si pod tím představí ledacos. Od pravěkých rituálů přes tajemná kouzla až po směsici různých módních trendů. Tady je několik nejčastějších mýtů, které je dobré uvést na pravou míru.</p>
 
       <h3>Mýtus 1: Animismus je staré náboženství s pevnými pravidly</h3>
       <p>Není. Animismus nemá jednu posvátnou knihu, jednotnou církev ani závazné předpisy. Je to spíš základní způsob vnímání světa – pohled, podle kterého má příroda, místa, organismy i věci vlastní duši nebo si zaslouží hluboký respekt.</p>
