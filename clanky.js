@@ -136,6 +136,21 @@ const MODLITBY = [
     nazev: "Duše geometrie",
     prilezitost: "Při pohledu na architekturu, řemeslný nákres, klenbu nebo soulad tvarů v přírodě",
     text: "Zdravím tě, duše geometrie, v klidné míře, poměrech a řádu, který spojuje kámen, světlo i prostor. Pomoz mi vnímat rovnováhu, aniž bych z ní dělal tvrdou klec pro život."
+  },
+  {
+    nazev: "Duše dřeva",
+    prilezitost: "Při práci se dřevem, u starého nábytku, roubenky nebo při přiložení do kamen",
+    text: "Děkuji ti, dřevo, za roky deště, světla i trpělivosti, které máš v sobě zapsané v letokruzích. Děkuji za teplo, oporu i tvar, který dáváš našemu domovu. Kéž s tebou zacházím šetrně a s úctou k stromu, ze kterého jsi vzešlo."
+  },
+  {
+    nazev: "Duše České republiky",
+    prilezitost: "Při cestování krajinou, pohledu z rozhledny nebo zamyšlení nad domovem a společným prostorem",
+    text: "Zdravím tě, duše této země – v tvých kopcích, řekách, starých cestách, městech i tichých lesích. Děkuji všem generacím, které tu žily, stavěly i pečovaly o půdu. Kéž mezi lidmi i krajinou roste klid, poctivost, míra a vzájemná ohleduplnost."
+  },
+  {
+    nazev: "Duše jablka",
+    prilezitost: "Při sklizni, podzimní procházce sadem nebo před obyčejným jídlem",
+    text: "Děkuji ti, jablko, za květ, který přečkal jaro, za déšť, slunce i trpělivost stromu. Připomínej mi, že i prostý plod nese celý rok práce a péče, a uč mě přijímat ho s vděčností a bez plýtvání."
   }
 ];
 
@@ -677,6 +692,82 @@ const CLANKY = [
 
       <h3>Péče a loučení</h3>
       <p>Respekt k hračkám znamená míru bez fetišizace – umět je opatrovat, dokud dávají smysl, a když už doslouží, rozloučit se s nimi věcně a s úctou.</p>
+    `
+  },
+  {
+    id: "animismus-a-panteismus",
+    nazev: "Animismus a panteismus",
+    datum: "Souvislosti a inspirace",
+    obrazek: "",
+    perex: "Oba přístupy nehledají Boha nad světem, ale dívají se na něj jinak: panteismus přes jednotu celku, animismus přes vztah a mnohost.",
+    obsah: `
+      <p>Panteismus i animismus se často potkávají v tom, že nepotřebují nadřazeného vládce kdesi mimo přírodu. Přesto se jejich optika liší: panteismus zdůrazňuje jednotu celku, zatímco animismus se opírá o konkrétní přítomnosti a vztahy.</p>
+
+      <h3>Jedno velké „vše“ vs. mnoho tváří</h3>
+      <p>V panteistickém pohledu splývá svět v jeden posvátný celek. V animistickém pohledu, jak ho drží <strong>animismus.eu</strong>, zůstává důležitá mnohost – konkrétní strom, řeka, dům i člověk mají vlastní místo a nikdo nemá právo povyšovat se nad ostatní.</p>
+
+      <h3>Duchovní a sekulární rovina</h3>
+      <p>V duchovním čtení jde o síť rovnocenných duší místo jediného monoteistického středu; v sekulárním o věcný pohled na provázané ekosystémy a konkrétní místa.</p>
+
+      <h3>Kde si rozumějí</h3>
+      <p>Oba směry odmítají aroganci člověka vůči okolí a vedou k pokoji, střídmosti a úctě k tomu, co nás přesahuje.</p>
+    `
+  },
+  {
+    id: "animismus-a-internetove-trendy",
+    nazev: "Animismus a internetové trendy",
+    datum: "Zamyšlení",
+    obrazek: "",
+    perex: "Virální vlny, figurky i memy ukazují, jak snadno se z věcí a pozornosti stane obsah na jeden týden – a jak si udržet míru.",
+    obsah: `
+      <p>Internetové vlny přicházejí a mizí rychleji než roční období: sběratelské hračky jako Labubu, virální sladkosti typu dubajské čokolády i opakované memy či čísla jako „67“. Z animistického pohledu není hlavní otázkou, zda se jim vysmát, ale jak ovlivňují náš vztah k věcem a pozornosti.</p>
+
+      <h3>Pozadí každého trendu</h3>
+      <p>I za věcí, která vznikla z marketingu nebo krátké zábavy, stojí suroviny, práce rukou, energie a lidský čas. Rychlá móda nás ale svádí vnímat ji jen jako jednorázovou kulisu.</p>
+
+      <h3>Duchovní a sekulární čtení</h3>
+      <p>V širším duchovním pojetí nese svůj otisk i populární předmět; v sekulárním jde o střízlivou kontrolu spotřeby, plýtvání a tlaku davu.</p>
+
+      <h3>Jak zůstat v klidu</h3>
+      <p>Stačí míra: potěšit se bez křeče, nevyhazovat hned, když vlna opadne, a nenechat si od algoritmů diktovat, co má hodnotu.</p>
+    `
+  },
+  {
+    id: "kulturni-apropriace-a-animismus",
+    nazev: "Kulturní apropriace a animismus",
+    datum: "Zamyšlení",
+    obrazek: "",
+    perex: "Animismus nepatří žádné jediné kultuře, ale to neznamená, že je v pořádku přejímat cizí obřady bez kontextu a prodávat je jako kulisu.",
+    obsah: `
+      <p>Animismus jako obecný způsob vnímání světa nemá jednoho vlastníka. To ale neznamená, že je přirozené nebo ohleduplné vytrhávat konkrétní rituály, symboly či názvy původních kultur z jejich dějin a dělat z nich módní rekvizitu.</p>
+
+      <h3>Obecný postoj vs. cizí tradice</h3>
+      <p>Respekt k lesu, prameni, starému domu nebo obyčejnému předmětu nepotřebuje cizí kostým. Jiné je inspirovat se myšlenkou a jiné vydávat komerční napodobeninu za autentickou cestu.</p>
+
+      <h3>Duchovní a sekulární rovina</h3>
+      <p>V duchovním čtení jde o úctu k paměti a důstojnosti jiných společenství; v sekulárním o obyčejnou poctivost, věcnost a odmítání prázdné exotiky.</p>
+
+      <h3>Co máme přímo před sebou</h3>
+      <p>Nejpevnější oporou zůstává vlastní jazyk, krajina kolem nás a tichá pozornost bez cizích nálepek.</p>
+    `
+  },
+  {
+    id: "animisticky-zimni-slunovrat",
+    nazev: "Animistický zimní slunovrat",
+    datum: "Roční období a tradice",
+    obrazek: "",
+    perex: "Nejkratší den v roce připomíná přirozený zlom světla, hodnotu ticha i to, že život v zimě pokračuje bez velkých obřadů.",
+    obsah: `
+      <p>Zimní slunovrat je prostý astronomický a krajinný zlom: noc dosáhne svého vrcholu a den se začíná pomalu vracet. V animistickém pojetí nepotřebuje žádné okázalé rituály ani novopohanská dogmata.</p>
+
+      <h3>Tma jako součást roku</h3>
+      <p>Zima není chyba v systému. Stromy, půda i lidé potřebují období útlumu, aby mělo jaro kam navázat.</p>
+
+      <h3>Duchovní a sekulární čtení</h3>
+      <p>V duchovní rovině jde o tiché uznání rytmu světla a zimní přítomnosti; v sekulárním o vědomí biologických a planetárních cyklů.</p>
+
+      <h3>Drobnosti bez obřadu</h3>
+      <p>Stačí svíčka na stole, krátká procházka za soumraku a poděkování za teplo domova i střechu nad hlavou.</p>
     `
   }
 ];
